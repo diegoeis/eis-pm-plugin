@@ -1,0 +1,8 @@
+{
+  "name": "eis-pm-plugin",
+  "version": "1.0.0",
+  "description": "Use this to facilitate your management work as a Product Manager. Write feature specs, plan roadmaps, create status reports, and more. Keep stakeholders updated and stay ahead of the competitive landscape.",
+  "author": {
+    "name": "Diego Eis"
+  }
+}
